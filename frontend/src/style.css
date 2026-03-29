@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+  --bg-deep: #0D0D12;
+  --bg-card: rgba(255, 255, 255, 0.03);
+  --border-neon: rgba(138, 43, 226, 0.4);
+  --accent-purple: #8A2BE2;
+  --accent-glow: 0 0 15px rgba(138, 43, 226, 0.6);
+  --text-main: #E2E8F0;
+  --text-muted: #94A3B8;
+  --glass-blur: blur(12px);
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-deep);
+  color: var(--text-main);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background: var(--bg-card);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+}
+
+/* Botões Neon Brilhantes */
+.btn-neon {
+  background: transparent;
+  color: #fff;
+  border: 1px solid var(--accent-purple);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+}
+
+.btn-neon:hover {
+  background: var(--accent-purple);
+  box-shadow: var(--accent-glow);
+  transform: translateY(-2px);
+}
+
+.btn-neon:disabled {
+  border-color: #555;
+  color: #555;
+  cursor: not-allowed;
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+}
+
+/* Inputs Luxuosos */
+.input-glass {
+  width: 100%;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: white;
+  font-family: 'Inter';
+  outline: none;
+  transition: var(--transition);
+}
+
+.input-glass:focus {
+  border-color: var(--accent-purple);
+  box-shadow: 0 0 8px rgba(138, 43, 226, 0.3);
+}
+
+/* Layouts utilitários */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}

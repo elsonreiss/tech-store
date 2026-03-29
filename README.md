@@ -50,5 +50,5 @@ npm run dev
 Seu painel estará rodando em `http://localhost:3000`. Crie seu primeiro POST no `/auth/register` usando os tutoriais da pasta src.
 
 <p align="center">
- Desenvolvido como Projeto Base Profissional ao longo do Bootcamp de Tecnologias em 2026.
+ Desenvolvido como trabalho acadêmico para o curso de graduação em Análise e Desenvolvimento de Sistemas (ADS) da UNAMA.
 </p>
