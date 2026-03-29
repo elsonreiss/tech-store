@@ -1,0 +1,23 @@
+# Caches e Pacotes Base do NodeJS
+node_modules/
+.npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variáveis Secretas de Ambiente e Segurança
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Ferramentas IDE e Logs de SO
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Caches Temporários do Supabase / Prisma Cliente
+/generated/prisma
+.prisma/
